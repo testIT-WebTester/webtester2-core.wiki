@@ -9,7 +9,7 @@ Lets take a look at how page objects are defined:
 ```java
 public class LoginPage {
 
-	// NOTE: you could static import all Selenide.XXX static methods
+    // NOTE: you could static import all Selenide.XXX static methods
 
     /* workflows */
 
@@ -40,6 +40,7 @@ public class LoginPage {
 **WebTester**
 
 ```java
+// possibility #1 - with @IdentifyUsing
 public interface LoginPage extends Page {
 
     @IdentifyUsing("#input_un")
@@ -48,11 +49,6 @@ public interface LoginPage extends Page {
     PasswordField password();
     @IdentifyUsing (value="submit", how = Id.class)
     Button submit();
-
-    @PostConstruct
-    public void assertThatCorrectPageIsDisplayed () {
-        assertThat(getBrowser().getPageTitle(), is("TestApp: Login"));
-    }
 
     /* workflows */
 
@@ -74,6 +70,34 @@ public interface LoginPage extends Page {
 
     default WelcomePage clickLogin () {
         submit().click();
+        return create(WelcomePage.class);
+    }
+
+}
+
+// possibility #2 - minimal with Ad-Hoc finding
+public interface LoginPage extends Page {
+
+    /* workflows */
+
+    default WelcomePage login (String username, String password) {
+        return setUsername(username).setPassword(password).clickLogin();
+    }
+
+    /* actions */
+
+    default LoginPage setUsername (String username) {
+        find("#input_un").clear().sendKeys(username);
+        return this;
+    }
+
+    default LoginPage setPassword (String password) {
+        find("#input_p").clear().sendKeys(password);
+        return this;
+    }
+
+    default WelcomePage clickLogin () {
+        find("#submit").click();
         return create(WelcomePage.class);
     }
 
