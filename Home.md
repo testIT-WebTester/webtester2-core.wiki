@@ -8,5 +8,11 @@ It is the product of years of consulting experience in various projects and aims
 
 * [Current](https://github.com/testIT-WebTester/webtester2-core/blob/master/documentation/README.md)
 
+### Which Version to Use?
+
+| WebTester | min. Java Version | max. Selenium Version |
+| --------- | ----------------- | --------------------- |
+| current   | Java 8            | current               |
+
 ### Questions
 In case you have questions contact us via [e-mail](mailto:webtester@novatec-gmbh.de) or open an [issue](https://github.com/testIT-WebTester/webtester2-core/issues).
