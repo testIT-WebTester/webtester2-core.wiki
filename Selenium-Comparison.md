@@ -51,11 +51,11 @@ public class LoginPage {
 **WebTester**
 
 ```java
-public interface LoginPage extends Page { // (1)
+public interface LoginPage extends Page {
 
     @Named("username")
-    @IdentifyUsing("#input_un") // (2)
-    TextField username(); // (3)
+    @IdentifyUsing("#input_un")
+    TextField username();
 
     @Named("password")
     @IdentifyUsing("#input_p")
@@ -65,12 +65,12 @@ public interface LoginPage extends Page { // (1)
     @IdentifyUsing(value="submit", how=Id.class)
     Button submit();
 
-    @PostConstruct // (4)
+    @PostConstruct
     public void assertThatCorrectPageIsDisplayed () {
         assertThat(getBrowser().getPageTitle(), is("TestApp: Login"));
     }
 
-    /* workflows */  // (5)
+    /* workflows */
 
     default WelcomePage login (String username, String password) {
         return setUsername(username).setPassword(password).clickLogin();
@@ -90,7 +90,7 @@ public interface LoginPage extends Page { // (1)
 
     default WelcomePage clickLogin () {
         submit().click();
-        return create(WelcomePage.class); // (6)
+        return create(WelcomePage.class);
     }
 
 }
@@ -162,24 +162,24 @@ public class LoginTest  {
 ```java
 public class LoginTest  {
 
-    static Browser browser; // (1)
+    static Browser browser;
     LoginPage startPage;
 
     /* life cycle*/
 
     @BeforeClass
     public static void initBrowser () {
-        browser = new FirefoxFactory().createBrowser(); // (2)
+        browser = new FirefoxFactory().createBrowser();
     }
 
     @Before
     public void initStartPage () {
-        startPage = browser.open().url("http://localhost:8080/login", LoginPage.class); // (3)
+        startPage = browser.open().url("http://localhost:8080/login", LoginPage.class);
     }
 
     @AfterClass
     public static void closeBrowser () {
-        browser.close() // (4)
+        browser.close();
     }
 
     /* tests */
