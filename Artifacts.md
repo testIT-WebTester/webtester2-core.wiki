@@ -1,5 +1,3 @@
-> The artifacts are not yet publicly available, but will be soon
-
 You can find all of the following artifacts in the [Maven Central Repository](http://search.maven.org/#search|ga|1|g%3A%22info.novatec.testit%22).
 
 ## Maven
