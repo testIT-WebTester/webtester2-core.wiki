@@ -16,12 +16,12 @@ It is the product of years of consulting experience in various projects and aims
 
 ### Release Schedule
 
-| Version   | Planned Date |
-| --------- | ------------ |
-| 2.0.0.RC1 | 2016-05-18   |
-| 2.0.0.RC2 | 2016-06-17   |
-| 2.0.0     | 2016-07-01   |
-| 2.1.0     | Q4 2016      |
+| Version   | Planned Date | Done? |
+| --------- | ------------ | ----- |
+| 2.0.0.RC1 | 2016-05-18   | ✓     |
+| 2.0.0.RC2 | 2016-06-17   |       |
+| 2.0.0     | 2016-07-01   |       |
+| 2.1.0     | Q4 2016      |       |
 
 ### Questions
 In case you have questions contact us via [e-mail](mailto:webtester@novatec-gmbh.de) or open an [issue](https://github.com/testIT-WebTester/webtester2-core/issues).
