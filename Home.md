@@ -25,3 +25,9 @@ It is the product of years of consulting experience in various projects and aims
 
 ### Questions
 In case you have questions contact us via [e-mail](mailto:webtester@novatec-gmbh.de) or open an [issue](https://github.com/testIT-WebTester/webtester2-core/issues).
+
+### Contributors
+
+* Axel Schüssler (bitterblue)
+* Sebastian Letzel (Drakojin)
+* Stefan Ludwig (slu-it)
