@@ -1,0 +1,9 @@
+```xml
+<repository>
+	<id>oss-sonatype</id>
+	<url>https://oss.sonatype.org/content/repositories/snapshots</url>
+	<snapshots>
+		<enabled>true</enabled>
+	</snapshots>
+</repository>
+```
