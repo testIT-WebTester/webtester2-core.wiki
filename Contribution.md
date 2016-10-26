@@ -9,9 +9,10 @@ In order to keep the format of Java classes the same for every class we provide 
 # Quality Standards
 
 * We try to adhere to the clean code standards proposed by [Robert. C. Martin](https://www.google.com/search?q=bob+martin+clean+code)
+* There are a hand full of explicit [Guidelines](https://github.com/testIT-WebTester/webtester2-core/wiki/Coding-Guidelines).
 * There must be tests for every feature!
   * unit over integration tests
-  * prove your assumption of Seleniums behavior with a simple integration test
+  * prove your assumption of Selenium's behavior with a simple integration test
   * use existing tests as guides and how to patterns
 * There is a [user documentation](https://github.com/testIT-WebTester/webtester2-core/blob/master/documentation/README.md)!
   * if you change a feature and there is a documentation for that area of that framework you have to adapt the documentation as well
