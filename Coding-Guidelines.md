@@ -7,4 +7,4 @@ It is the callers responsibility to handle `NULL` values, not the callees!
 
 There are of course exception to the rule.
 These cases must be explicitly documented in the method's JavaDoc!
-If the documentation does not state "...can be null" the method can't!
+If the documentation does not state `"...can be null"` the method can't!
