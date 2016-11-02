@@ -13,7 +13,7 @@ It is the product of years of consulting experience in various projects and aims
 
 | WebTester | min. Java Version | max. Selenium Version |
 | --------- | ----------------- | --------------------- |
-| 2.0.3     | Java 8            | current               |
+| 2.0.4     | Java 8            | current               |
 
 ### Release Schedule
 
