@@ -6,6 +6,9 @@ In order to keep the format of Java classes the same for every class we provide 
 - [IntelliJ XML](https://github.com/testIT-WebTester/webtester2-core/blob/master/development/intellij_formatter.xml) / [IntelliJ Settings JAR](https://github.com/testIT-WebTester/webtester2-core/blob/master/development/intellij-formatter-settings.jar)
 - [Eclipse](https://github.com/testIT-WebTester/webtester2-core/blob/master/development/eclipse_formatter.xml)
 
+# Project Lombok
+WebTester 2 makes use of (Project Lombok)[https://projectlombok.org/]. You might need to install a plugin in order to compile code within your IDE.
+
 # Quality Standards
 
 * We try to adhere to the clean code standards proposed by [Robert. C. Martin](https://www.google.com/search?q=bob+martin+clean+code)
