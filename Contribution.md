@@ -7,7 +7,7 @@ In order to keep the format of Java classes the same for every class we provide 
 - [Eclipse](https://github.com/testIT-WebTester/webtester2-core/blob/master/development/eclipse_formatter.xml)
 
 # Project Lombok
-WebTester 2 makes use of (Project Lombok)[https://projectlombok.org/]. You might need to install a plugin in order to compile code within your IDE.
+WebTester 2 makes use of [Project Lombok](https://projectlombok.org). You might need to install a plugin in order to compile code within your IDE.
 
 # Quality Standards
 
