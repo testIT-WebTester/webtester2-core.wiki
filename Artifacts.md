@@ -1,8 +1,20 @@
 You can find all of the following artifacts in the [Maven Central Repository](http://search.maven.org/#search|ga|1|g%3A%22info.novatec.testit%22). 
 
-`webtester.version = 2.1.0.RC1`
+Current Release Version: `webtester.version = 2.1.0.RC1`
 
-## Maven
+If you want to use the latest SNAPSHOT version of WebTester, you can use the following repository. But be warned, this might at times contain an unstable version with experimental features!
+
+```xml
+<repository>
+	<id>oss-sonatype</id>
+	<url>https://oss.sonatype.org/content/repositories/snapshots</url>
+	<snapshots>
+		<enabled>true</enabled>
+	</snapshots>
+</repository>
+```
+
+## Dependencies for Maven
 
 ```xml
 <dependencies>
@@ -45,7 +57,7 @@ You can find all of the following artifacts in the [Maven Central Repository](ht
 </dependencies>
 ```
 
-## Gradle
+## Dependencies for Gradle
 
 ```groovy
 dependencies {
