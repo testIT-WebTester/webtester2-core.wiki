@@ -49,11 +49,11 @@ You can find all of the following artifacts in the [Maven Central Repository](ht
 
 ```groovy
 dependencies {
-    testCompile group: 'info.novatec.testit', name: 'webtester-core', version: '${webtester.version}'
-    testCompile group: 'info.novatec.testit', name: 'webtester-support-assertj3', version: '${webtester.version}' 
-    testCompile group: 'info.novatec.testit', name: 'webtester-support-hamcrest', version: '${webtester.version}'
-    testCompile group: 'info.novatec.testit', name: 'webtester-support-junit4', version: '${webtester.version}'
-    testCompile group: 'info.novatec.testit', name: 'webtester-support-junit5', version: '${webtester.version}'
-    testCompile group: 'info.novatec.testit', name: 'webtester-support-spring4', version: '${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-core:${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-support-assertj3:${webtester.version}' 
+    testCompile 'info.novatec.testit:webtester-support-hamcrest:${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-support-junit4:${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-support-junit5:${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-support-spring4:${webtester.version}'
 }
 ```
