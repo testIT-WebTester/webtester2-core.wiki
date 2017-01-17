@@ -33,5 +33,6 @@ In case you have questions contact us via [e-mail](mailto:webtester@novatec-gmbh
 ### Contributors
 
 * Axel Schüssler ([bitterblue](https://github.com/bitterblue))
+* Daniel Bednorz ([dbe-it](https://github.com/dbe-it))
 * Sebastian Letzel ([Drakojin](https://github.com/Drakojin))
 * Stefan Ludwig ([slu-it](https://github.com/slu-it))
