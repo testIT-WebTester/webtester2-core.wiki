@@ -1,0 +1,83 @@
+
+image:https://raw.githubusercontent.com/testIT-WebTester/webtester2-core/master/logo.png[testIT WebTester]
+
+testIT WebTester is a web-application UI test automation framework based
+on Selenium (http://www.seleniumhq.org).
+
+It is the product of years of consulting experience in various projects
+and aims at providing a very intuitive, declarative and extendable API
+for writing programmatic UI tests in Java.
+
+=== Versions & Documentation
+
+|===
+|Version | Documentation
+
+|2.2-SNAPSHOT
+|link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.2-SNAPSHOT&e=html[HTML]
+
+|2.1-SNAPSHOT
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/releases/2.1.x/documentation/README.md[Markdown]
+
+|2.1.1
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.1/documentation/README.md[Markdown]
+
+|2.1.0
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.0/documentation/README.md[Markdown]
+
+|2.0-SNAPSHOT
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/releases/2.0.x/documentation/README.md[Markdown]
+
+|2.0.4
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.4/documentation/README.md[Markdown]
+
+|2.0.3
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.3/documentation/README.md[Markdown]
+
+|2.0.2
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.2/documentation/README.md[Markdown]
+
+|2.0.1
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.1/documentation/README.md[Markdown]
+
+|2.0.0
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.0/documentation/README.md[Markdown]
+
+|===
+
+All released version can be found https://github.com/testIT-WebTester/webtester2-core/releases[here].
+
+=== Release Schedule
+
+|===
+|Version |Planned Date
+
+|2.2.0
+|Q1 2017
+
+|2.3.0
+|Q2 2017
+
+|2.4.0
+|Q3 2017
+
+|2.5.0
+|Q4 2017
+|===
+
+[[questions]]
+Questions
+^^^^^^^^^
+
+In case you have questions contact us via
+mailto:webtester@novatec-gmbh.de[e-mail] or open an
+https://github.com/testIT-WebTester/webtester2-core/issues[issue].
+
+[[contributors]]
+Contributors
+^^^^^^^^^^^^
+
+* Axel Schüssler (https://github.com/bitterblue[bitterblue])
+* Daniel Bednorz (https://github.com/dbe-it[dbe-it])
+* Sebastian Letzel (https://github.com/Drakojin[Drakojin])
+* Stefan Ludwig (https://github.com/slu-it[slu-it])
