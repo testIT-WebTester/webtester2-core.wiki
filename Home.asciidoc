@@ -13,11 +13,20 @@ for writing programmatic UI tests in Java.
 |===
 |Version | Documentation
 
+|2.3-SNAPSHOT
+|link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.3-SNAPSHOT&e=html[HTML]
+
+|2.2.0
+|link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.2.0&e=html[HTML]
+
 |2.2-SNAPSHOT
 |link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.2-SNAPSHOT&e=html[HTML]
 
 |2.1-SNAPSHOT
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/releases/2.1.x/documentation/README.md[Markdown]
+
+|2.1.2
+|link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.2/documentation/README.md[Markdown]
 
 |2.1.1
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.1/documentation/README.md[Markdown]
@@ -51,9 +60,6 @@ All released version can be found https://github.com/testIT-WebTester/webtester2
 
 |===
 |Version |Planned Date
-
-|2.2.0
-|Q1 2017
 
 |2.3.0
 |Q2 2017
