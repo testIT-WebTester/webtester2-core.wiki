@@ -8,6 +8,21 @@ It is the product of years of consulting experience in various projects
 and aims at providing a very intuitive, declarative and extendable API
 for writing programmatic UI tests in Java.
 
+=== Release Schedule
+
+|===
+|Version |Planned Date
+
+|2.3.0
+|Q2 2017
+
+|2.4.0
+|Q3 2017
+
+|2.5.0
+|Q4 2017
+|===
+
 === Versions & Documentation
 
 |===
@@ -58,21 +73,6 @@ for writing programmatic UI tests in Java.
 |===
 
 All released version can be found https://github.com/testIT-WebTester/webtester2-core/releases[here].
-
-=== Release Schedule
-
-|===
-|Version |Planned Date
-
-|2.3.0
-|Q2 2017
-
-|2.4.0
-|Q3 2017
-
-|2.5.0
-|Q4 2017
-|===
 
 [[questions]]
 Questions
