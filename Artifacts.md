@@ -1,6 +1,6 @@
 You can find all of the following artifacts in the [Maven Central Repository](http://search.maven.org/#search|ga|1|g%3A%22info.novatec.testit%22). 
 
-Current Release Version: `webtester.version = 2.2.0`
+Current Release Version: `webtester.version = 2.2.1`
 
 If you want to use the latest SNAPSHOT version of WebTester, you can use the following repository. But be warned, this might at times contain an unstable version with experimental features!
 
