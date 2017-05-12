@@ -26,49 +26,63 @@ for writing programmatic UI tests in Java.
 === Versions & Documentation
 
 |===
-|Version | Documentation
+|Version |Documentation |CI Build
 
 |2.3-SNAPSHOT
 |link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.3-SNAPSHOT&e=html[HTML]
+|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=master["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
 
 |2.2-SNAPSHOT
 |link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.2-SNAPSHOT&e=html[HTML]
+|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=releases%2F2.2.x["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
 
 |2.2.1
 |link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.2.1/webtester-documentation-2.2.1.html[HTML]
+|
 
 |2.2.0
 |link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.2.0/webtester-documentation-2.2.0.html[HTML]
+|
 
 |2.1-SNAPSHOT
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/releases/2.1.x/documentation/README.md[Markdown]
+|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=releases%2F2.1.x["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
 
 |2.1.2
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.2/documentation/README.md[Markdown]
+|
 
 |2.1.1
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.1/documentation/README.md[Markdown]
+|
 
 |2.1.0
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.1.0/documentation/README.md[Markdown]
+|
 
 |2.0-SNAPSHOT
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/releases/2.0.x/documentation/README.md[Markdown]
+|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=releases%2F2.0.x["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
 
 |2.0.4
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.4/documentation/README.md[Markdown]
+|
 
 |2.0.3
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.3/documentation/README.md[Markdown]
+|
 
 |2.0.2
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.2/documentation/README.md[Markdown]
+|
 
 |2.0.1
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.1/documentation/README.md[Markdown]
+|
 
 |2.0.0
 |link:https://github.com/testIT-WebTester/webtester2-core/blob/v2.0.0/documentation/README.md[Markdown]
+|
 
 |===
 
