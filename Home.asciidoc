@@ -33,6 +33,10 @@ for writing programmatic UI tests in Java.
 |link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.3-SNAPSHOT&e=html[HTML]
 |image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=releases%2F2.3.x["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
 
+|2.3.1
+|link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.3.1/webtester-documentation-2.3.1.html[HTML]
+|
+
 |2.3.0
 |link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.3.0/webtester-documentation-2.3.0.html[HTML]
 |
