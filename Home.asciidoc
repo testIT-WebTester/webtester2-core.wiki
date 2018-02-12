@@ -14,13 +14,13 @@ for writing programmatic UI tests in Java.
 |Version |Planned Date
 
 |2.5.0
-|Q4 2017
+|Q2 2018
 
 |2.6.0
-|Q1 2018
+|Q3 2018
 
 |2.7.0
-|Q2 2018
+|Q4 2018
 |===
 
 === Versions & Documentation
