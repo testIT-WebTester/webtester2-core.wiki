@@ -13,13 +13,13 @@ for writing programmatic UI tests in Java.
 |===
 |Version |Planned Date
 
-|2.5.0
+|2.6.0
 |Q2 2018
 
-|2.6.0
+|2.7.0
 |Q3 2018
 
-|2.7.0
+|2.8.0
 |Q4 2018
 |===
 
@@ -28,9 +28,17 @@ for writing programmatic UI tests in Java.
 |===
 |Version |Documentation |CI Build
 
+|2.5-SNAPSHOT
+|link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.5-SNAPSHOT&e=html[HTML]
+|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=master["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
+
+|2.5.0
+|link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.5.0/webtester-documentation-2.5.0.html[HTML]
+|
+
 |2.4-SNAPSHOT
 |link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.4-SNAPSHOT&e=html[HTML]
-|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=master["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
+|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=releases%2F2.4.x["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
 
 |2.4.0
 |link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.4.0/webtester-documentation-2.4.0.html[HTML]
