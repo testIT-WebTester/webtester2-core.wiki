@@ -28,6 +28,12 @@ If you want to use the latest SNAPSHOT version of WebTester, you can use the fol
     </dependency>
     <dependency>
         <groupId>info.novatec.testit</groupId>
+        <artifactId>webtester-kotlin</artifactId>
+        <version>${webtester.version}</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>
+        <groupId>info.novatec.testit</groupId>
         <artifactId>webtester-support-assertj3</artifactId>
         <version>${webtester.version}</version>
         <scope>test</scope>
@@ -64,6 +70,7 @@ If you want to use the latest SNAPSHOT version of WebTester, you can use the fol
 ```groovy
 dependencies {
     testCompile 'info.novatec.testit:webtester-core:${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-kotlin:${webtester.version}'
     testCompile 'info.novatec.testit:webtester-support-assertj3:${webtester.version}' 
     testCompile 'info.novatec.testit:webtester-support-hamcrest:${webtester.version}'
     testCompile 'info.novatec.testit:webtester-support-junit4:${webtester.version}'
