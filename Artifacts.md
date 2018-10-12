@@ -62,6 +62,12 @@ If you want to use the latest SNAPSHOT version of WebTester, you can use the fol
         <version>${webtester.version}</version>
         <scope>test</scope>
     </dependency>
+    <dependency>
+        <groupId>info.novatec.testit</groupId>
+        <artifactId>webtester-support-spring5</artifactId>
+        <version>${webtester.version}</version>
+        <scope>test</scope>
+    </dependency>
 </dependencies>
 ```
 
@@ -76,5 +82,6 @@ dependencies {
     testCompile 'info.novatec.testit:webtester-support-junit4:${webtester.version}'
     testCompile 'info.novatec.testit:webtester-support-junit5:${webtester.version}'
     testCompile 'info.novatec.testit:webtester-support-spring4:${webtester.version}'
+    testCompile 'info.novatec.testit:webtester-support-spring5:${webtester.version}'
 }
 ```
