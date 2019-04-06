@@ -8,21 +8,6 @@ It is the product of years of consulting experience in various projects
 and aims at providing a very intuitive, declarative and extendable API
 for writing programmatic UI tests in Java.
 
-=== Release Schedule
-
-|===
-|Version |Planned Date
-
-|2.8.0
-|Q4 2018
-
-|2.9.0
-|Q1 2019
-
-|2.10.0
-|Q2 2019
-|===
-
 === Versions & Documentation
 
 |===
