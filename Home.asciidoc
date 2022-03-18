@@ -13,9 +13,13 @@ for writing programmatic UI tests in Java.
 |===
 |Version |Documentation |CI Build
 
-|2.10-SNAPSHOT
-|link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.10-SNAPSHOT&e=html[HTML]
-|image:https://travis-ci.org/testIT-WebTester/webtester2-core.svg?branch=master["Build Status", link="https://travis-ci.org/testIT-WebTester/webtester2-core"]
+|2.11-SNAPSHOT
+|link:https://oss.sonatype.org/service/local/artifact/maven/redirect?r=snapshots&g=info.novatec.testit&a=webtester-documentation&v=2.11-SNAPSHOT&e=html[HTML]
+|image:https://circleci.com/gh/testIT-WebTester/webtester2-core/tree/master.svg?style=svg["CircleCI", link="https://circleci.com/gh/testIT-WebTester/webtester2-core/tree/master"]
+
+|2.10.0
+|link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.10.0/webtester-documentation-2.10.0.html[HTML]
+|
 
 |2.9.0
 |link:https://repo1.maven.org/maven2/info/novatec/testit/webtester-documentation/2.9.0/webtester-documentation-2.9.0.html[HTML]
